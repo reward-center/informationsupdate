@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Giveaway Claim</title>
+    
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-F3LEC2EK4M"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-F3LEC2EK4M');
+    </script>
+
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            color: #333;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 480px; /* Optimal untuk HP */
+            background: white;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        .top-image {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .content-section {
+            padding: 20px;
+        }
+
+        .instruction-text {
+            font-size: 16px;
+            line-height: 1.5;
+            margin-bottom: 20px;
+            color: #444;
+            font-weight: 500;
+        }
+
+        .timer-container {
+            font-size: 18px;
+            font-weight: bold;
+            color: #d42f2f;
+            margin-bottom: 10px;
+        }
+
+        #timer {
+            font-size: 22px;
+            display: block;
+        }
+
+        .btn-claim {
+            display: inline-block;
+            text-decoration: none;
+            width: 80%;
+            padding: 15px 0;
+            font-size: 18px;
+            font-weight: bold;
+            color: #fff;
+            background: linear-gradient(45deg, #bf953f, #fcf6ba, #b38728, #fbf5b7, #aa771c);
+            background-size: 400% 400%;
+            border-radius: 50px;
+            border: none;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+            animation: gradientAnim 5s ease infinite, pulse 2s infinite;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin: 10px 0;
+        }
+
+        @keyframes gradientAnim {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+
+        .bottom-image {
+            width: 100%;
+            height: auto;
+            margin-top: auto; /* Memastikan gambar di paling bawah */
+            display: block;
+        }
+
+        .footer-spacer {
+            height: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <img src="https://www.image2url.com/r2/default/images/1777382073701-e0551c46-924d-4e4a-abd7-4a345ecb90ac.png" alt="Header" class="top-image">
+
+        <div class="content-section">
+            <p class="instruction-text">
+                To claim your giveaway prize, please complete one final validation step on the following page. This task is required to ensure that the winner's data is correct.
+            </p>
+
+            <div class="timer-container">
+                Offer Expires In:
+                <span id="timer">02:00</span>
+            </div>
+
+            <a href="https://checkmyapp.store/sl/n1gw8" class="btn-claim">CLAIM HERE</a>
+        </div>
+
+        <div class="footer-spacer"></div>
+
+        <img src="https://www.image2url.com/r2/default/images/1777280756114-548c3020-af34-4ec5-b58d-ec6e8271ec4d.png" alt="Footer" class="bottom-image">
+    </div>
+
+    <script>
+        // Countdown Timer Logic
+        function startTimer(duration, display) {
+            var timer = duration, minutes, seconds;
+            setInterval(function () {
+                minutes = parseInt(timer / 60, 10);
+                seconds = parseInt(timer % 60, 10);
+
+                minutes = minutes < 10 ? "0" + minutes : minutes;
+                seconds = seconds < 10 ? "0" + seconds : seconds;
+
+                display.textContent = minutes + ":" + seconds;
+
+                if (--timer < 0) {
+                    timer = 0; // Berhenti di 00:00
+                }
+            }, 1000);
+        }
+
+        window.onload = function () {
+            var twoMinutes = 60 * 2,
+                display = document.querySelector('#timer');
+            startTimer(twoMinutes, display);
+        };
+    </script>
+
+</body>
+</html>
